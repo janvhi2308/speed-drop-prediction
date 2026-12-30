@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or reference results in your research, please cite the paper below."
+title: "Does Weather Help Predict Hazardous Freeway Speed Drops? A Controlled Evaluation of Fusion, Gating and Missing Data on Two Networks"
+type: software
+authors:
+  - family-names: Chaurasia
+    given-names: Janvhi
+    affiliation: "Department of Computer Science and Engineering, Pranveer Singh Institute of Technology, Kanpur, India"
+  - family-names: Rawat
+    given-names: Anand
+    affiliation: "Department of Computer Science and Engineering, Pranveer Singh Institute of Technology, Kanpur, India"
+  - family-names: Chaurasiya
+    given-names: Maahi
+    affiliation: "Department of Computer Science and Engineering, Pranveer Singh Institute of Technology, Kanpur, India"
+  - family-names: Chawdhery
+    given-names: Malishka
+    affiliation: "Department of Computer Science and Engineering, Pranveer Singh Institute of Technology, Kanpur, India"
+  - family-names: Burman
+    given-names: Khushi
+    affiliation: "Department of Computer Science and Engineering, Pranveer Singh Institute of Technology, Kanpur, India"
+  - family-names: Chaurasia
+    given-names: Brijesh Kumar
+    affiliation: "Department of Mathematical Sciences and Computer Applications, Bundelkhand University, Jhansi, India"
+keywords:
+  - traffic safety
+  - loop detectors
+  - multimodal fusion
+  - weather
+  - missing data
+  - model evaluation
+  - METR-LA
+  - PEMS-BAY
+  - LightGBM
+  - PyTorch
+license: MIT
